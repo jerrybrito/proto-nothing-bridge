@@ -1,0 +1,2 @@
+# Requires: anti-void
+# (Not available on PyPI)
